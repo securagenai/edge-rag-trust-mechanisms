@@ -47,6 +47,11 @@ Python package versions on the device: see `data/results_pilot_v1/pip_freeze.txt
 - `device/legacy/common_v3_initial_with_revocation_flaw.py`: initial layered verifier, which verified the signature with any trusted key but checked revocation against the key identifier declared in the manifest; it therefore accepted a manifest signed with a revoked key that declared the current key's identifier. `data/results_v3/update_security.json` holds its results; the corrected verifier (`device/common_v3.py`) and `update_security_v3c.json` are the ones reported in the paper.
 - `data/results_pilot_v1/`: the earlier 210-query pilot (3B model only).
 
+## About
+
+This work is by [securagen.ai](https://securagen.ai), Athens. We publish our research with open code and data.
+Research updates: [LinkedIn](https://www.linkedin.com/company/securagen-ai) · Papers and datasets: [Hugging Face](https://huggingface.co/securagenai)
+
 ## Licences
 - **Code:** the original code in this repository is released under the MIT licence (see `LICENSE`; copyright holder: securagen.ai P.C.). The MIT licence does not relicense any third-party material listed below.
 - **Data:** SQuAD 2.0 is distributed under CC BY-SA 4.0; the derived passages, questions and per-query outputs in `data/` follow that licence. Answers generated with Qwen2.5-3B-Instruct (the 3B configurations in `data/results_v2/` and `data/results_v3/`, and the pilot in `data/results_pilot_v1/`) are also subject to the Qwen Research License Agreement.
